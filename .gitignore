@@ -1,0 +1,8 @@
+/myenv/
+/venv/
+/.venv/
+/prachi-portfolio/
+__pycache__/
+*.pyc
+.env
+*.mkv
